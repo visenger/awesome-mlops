@@ -682,6 +682,7 @@ This topic is extracted into our new [Awesome ML Model Governace repository](htt
 1. [AI Ethics Weekly](https://lighthouse3.com/newsletter/)
 1. [Announcing Projects To Know, a weekly machine intelligence and data science newsletter](https://blog.amplifypartners.com/announcing-projects-to-know/)
 1. [TWIML: This Week in Machine Learning and AI newsletter](https://twimlai.com/newsletter/)
+1. [Machine Learning at Scale — Free weekly newsletter and five open online books on production ML systems (RecSys, LLM inference, RAG, Ads) by Ludovico Bessi](https://machinelearningatscale.substack.com)
 1. [featurestore.org: Monthly Newsletter on Feature Stores for ML](https://www.featurestore.org/)
 1. [DataTalks.Club Community: Slack, Newsletter, Podcast, Weeekly Events](https://datatalks.club/)
 1. [Machine Learning Ops Roundup](https://mlopsroundup.substack.com/)
