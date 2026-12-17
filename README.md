@@ -630,6 +630,7 @@ A list of scientific and industrial papers and resources about Machine Learning 
 1. [Potemkin Data Science](https://mcorrell.medium.com/potemkin-data-science-fba2b5ba5cc6)
 1. [When Should You Not Invest in AI?](https://www.entrepreneur.com/article/359803)
 1. [Why 90% of machine learning models never hit the market. Most companies lack leadership support, effective communication between teams, and accessible data](https://thenextweb.com/news/why-most-machine-learning-models-never-hit-market-syndication)
+2. [Verovo](https://github.com/roy-tong/Verovo): Open-source local-first AI agent spend verifier and invoice auditor for Claude Code, Codex, Cursor, OpenCode, and OpenTelemetry `gen_ai` traces (MIT, 353★).
 </details>
 
 
