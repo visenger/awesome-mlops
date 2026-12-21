@@ -557,6 +557,7 @@ A list of scientific and industrial papers and resources about Machine Learning 
 1. [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)
 1. [SHADES OF CONWAY'S LAW](https://thinkinglabs.io/articles/2021/05/07/shades-of-conways-law.html)
 1. [Engineering Practices for Data Scientists](https://valohai.com/engineering-practices-ebook/)
+2. [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 </details>
 
 
